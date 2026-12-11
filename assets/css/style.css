@@ -518,3 +518,61 @@ section{padding:96px 0}
 .hero-v3 h1{font-size:clamp(2.3rem,4vw,3.4rem)}
 .hero-v3 .btn-row .btn{padding:13px 20px}
 .mosaic{height:560px;margin-top:6px}
+
+/* =========================================================
+   v4 — Ana sayfa: mağaza fotoğrafı kapakta, mobilde görsel ağırlık
+   ========================================================= */
+.hero-v4 .mosaic .m1 img{object-position:50% 22%}
+.gal-sec{background:var(--cream);padding-top:0}
+.gal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.gal-grid a{display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#e9e1d4;cursor:zoom-in}
+.gal-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.gal-grid a:hover img{transform:scale(1.06)}
+@media (max-width:980px){
+  .gal-grid{grid-template-columns:repeat(4,1fr);gap:10px}
+  .hero-v4 .mosaic .m1{aspect-ratio:4/5}
+  .hero-v4 .mosaic .m1 img{object-position:center}
+}
+@media (max-width:640px){
+  .m-hide{display:none!important}
+  .home .hero-v4{padding:12px 0 30px}
+  .hero-v4 .hero-grid{gap:18px}
+  .hero-v4 .mosaic{gap:6px;margin-top:0}
+  .hero-v4 .mosaic .m{border-radius:14px}
+  .hero-v4 .eyebrow{display:none}
+  .hero-v4 h1{font-size:1.75rem;line-height:1.15}
+  .hero-v4 .hero-loc{margin:8px 0 16px;font-size:.84rem}
+  .hero-v4 .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero-v4 .btn-row .btn{padding:12px 10px;font-size:.9rem}
+  .hero-v4 .btn-row .btn-wa{grid-column:1/-1}
+  .home section{padding:44px 0}
+  .home .gal-sec,.home section[style*="padding-top:0"]{padding-top:0}
+  .home .sec-head{margin-bottom:18px}
+  .home .sec-head .btn{display:none}
+  .home .cats-sec{padding-top:26px}
+  .home .sec-head h2,.home .center h2{font-size:1.7rem}
+  .home .cat-strip{gap:8px}
+  .home .cat-tile .ct-img{aspect-ratio:4/5;border-radius:14px}
+  .gal-grid{grid-template-columns:repeat(3,1fr);gap:6px}
+  .gal-grid a{border-radius:12px}
+  .home .pcard .body{padding:10px}
+  .home .pcat{display:none}
+  /* Hizmetler: 2 sütun, fotoğraf üstte, açıklama gizli */
+  .home #hizmetler .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .home .svc-card .art.photo{aspect-ratio:1/1}
+  .home .svc-card .body{padding:10px 12px 12px}
+  .home .svc-card h3{font-size:1.02rem;margin:0}
+  .home .svc-card p,.home .svc-card .more{display:none}
+  /* Metin blokları sadeleşir */
+  .home .split{gap:20px}
+  .home .split .checks,.home .sec-head .lead,.home .feat p,.home .step p,.home .ig-band .lead{display:none}
+  .home .why .grid{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .home .feat{padding:14px 8px;text-align:center}
+  .home .feat .ic{width:40px;height:40px;border-radius:12px;margin:0 auto 8px}
+  .home .feat .ic svg{width:22px;height:22px}
+  .home .feat h3{font-size:.86rem;margin:0;line-height:1.2}
+  .home .steps{grid-template-columns:1fr 1fr;gap:10px}
+  .home .step{padding:16px 14px}
+  .home .step::before{font-size:2rem;margin-bottom:6px}
+  .home .step h3{font-size:1.02rem;margin:0}
+}

@@ -3,7 +3,7 @@
 Adana Güneş Çiçek için hazırlanmış, çok sayfalı, mobil uyumlu ve SEO odaklı statik web sitesi.
 
 - **Telefon:** 0542 486 37 01
-- **Adres:** Yeşilyurt Mah., 70192. Sk., 01150 Seyhan/Adana
+- **Adres:** Yeşilyurt Mah., İbo Osman Cad. No:117/B, 01150 Seyhan/Adana
 - **Instagram:** [@gunescicekadana](https://www.instagram.com/gunescicekadana/)
 
 ## Sayfalar (31)
