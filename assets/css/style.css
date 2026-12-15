@@ -576,3 +576,26 @@ section{padding:96px 0}
   .home .step::before{font-size:2rem;margin-bottom:6px}
   .home .step h3{font-size:1.02rem;margin:0}
 }
+
+/* v5 — Mobilde kapak yalnızca mağaza fotoğrafı; başlık, adres, butonlar ve 4 kare "Seyhan'dan tüm Adana'ya" bölümüne taşındı */
+.hero-moved{display:none}
+@media (max-width:980px){
+  .hero-v4 .hero-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .hero-v4 .hero-txt > :not(h1){display:none!important}
+  .hero-v4 .mosaic .m:not(.m1){display:none}
+  .hero-v4 .mosaic{display:block;height:auto;margin:0}
+  .hero-v4 .mosaic .m1{display:block}
+  .home .hero-v4{padding:12px 0 0}
+  .home .cats-sec{padding-top:22px}
+  .hero-moved{display:block;margin-bottom:26px}
+  .hm-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .hm-thumbs .m{position:relative;display:block;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#e9e1d4;cursor:zoom-in}
+  .hm-thumbs .m img{width:100%;height:100%;object-fit:cover;display:block}
+  .hm-thumbs .m-lbl{display:none}
+  .hm-title{font-family:var(--serif);font-size:1.75rem;line-height:1.15;color:var(--forest);font-weight:600;margin:18px 0 0}
+  .hm-title em{font-style:italic;color:var(--rose)}
+  .hero-moved .hero-loc{margin:8px 0 16px;font-size:.84rem}
+  .hero-moved .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .hero-moved .btn-row .btn{padding:12px 10px;font-size:.9rem;justify-content:center}
+  .hero-moved .btn-row .btn-wa{grid-column:1/-1}
+}
